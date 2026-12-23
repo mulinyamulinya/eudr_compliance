@@ -1,0 +1,262 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:lot_code",
+ "creation": "2026-12-17 08:11:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "lot_code",
+  "operation",
+  "event_on",
+  "crop",
+  "product_form",
+  "output_kg",
+  "ticket",
+  "intake_section",
+  "source_plot",
+  "picked_on",
+  "cooperative",
+  "rate_ugx",
+  "intake_value",
+  "supplier",
+  "purchase_receipt",
+  "receipt_item",
+  "input_section",
+  "ingredients",
+  "total_input_kg",
+  "loss_kg",
+  "yield_pct",
+  "process_note",
+  "shipment_section",
+  "sales_invoice",
+  "sale_item",
+  "consignee",
+  "destination_country",
+  "evidence_section",
+  "lot_proof",
+  "record_check",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "lot_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Lot or dispatch code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "operation",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Operation",
+   "options": "Purchase\nAggregation\nProcessing\nDispatch",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "event_on",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "crop",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Crop",
+   "options": "Coffee\nCocoa",
+   "reqd": 1
+  },
+  {
+   "fieldname": "product_form",
+   "fieldtype": "Select",
+   "label": "Output form",
+   "options": "Cherry\nParchment\nDried cherry\nGreen coffee\nRoasted coffee\nWet beans\nFermented beans\nDry beans\nCocoa nibs\nCocoa liquor",
+   "reqd": 1
+  },
+  {
+   "fieldname": "output_kg",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Received, produced or dispatched kg",
+   "reqd": 1
+  },
+  {
+   "description": "Use a unique, stable reference. Include a line or bag identifier for a split delivery.",
+   "fieldname": "ticket",
+   "fieldtype": "Data",
+   "label": "Unique delivery, run or dispatch ticket",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "depends_on": "eval:doc.operation==\"Purchase\"",
+   "fieldname": "intake_section",
+   "fieldtype": "Section Break",
+   "label": "Grower delivery"
+  },
+  {
+   "fieldname": "source_plot",
+   "fieldtype": "Link",
+   "label": "Production plot",
+   "options": "EUDR Source Plot"
+  },
+  {
+   "fieldname": "picked_on",
+   "fieldtype": "Date",
+   "label": "Harvest date"
+  },
+  {
+   "fieldname": "cooperative",
+   "fieldtype": "Data",
+   "label": "Cooperative or collection centre"
+  },
+  {
+   "fieldname": "rate_ugx",
+   "fieldtype": "Float",
+   "label": "Agreed UGX per kg"
+  },
+  {
+   "fieldname": "intake_value",
+   "fieldtype": "Float",
+   "label": "Indicative grower value in UGX",
+   "read_only": 1
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "ERP supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "fieldtype": "Link",
+   "label": "Submitted purchase receipt",
+   "options": "Purchase Receipt"
+  },
+  {
+   "description": "Match the crop and form. A missing receipt leaves a review hold.",
+   "fieldname": "receipt_item",
+   "fieldtype": "Link",
+   "label": "Received item in kg",
+   "options": "Item"
+  },
+  {
+   "depends_on": "eval:doc.operation!=\"Purchase\"",
+   "fieldname": "input_section",
+   "fieldtype": "Section Break",
+   "label": "Input lots and reconciliation"
+  },
+  {
+   "fieldname": "ingredients",
+   "fieldtype": "Table",
+   "label": "Contributing lots",
+   "options": "EUDR Lot Input"
+  },
+  {
+   "fieldname": "total_input_kg",
+   "fieldtype": "Float",
+   "label": "Input kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loss_kg",
+   "fieldtype": "Float",
+   "label": "Weight removed or lost in kg",
+   "read_only": 1
+  },
+  {
+   "fieldname": "yield_pct",
+   "fieldtype": "Percent",
+   "label": "Recovery",
+   "read_only": 1
+  },
+  {
+   "fieldname": "process_note",
+   "fieldtype": "Small Text",
+   "label": "Process, moisture and by-products"
+  },
+  {
+   "depends_on": "eval:doc.operation==\"Dispatch\"",
+   "fieldname": "shipment_section",
+   "fieldtype": "Section Break",
+   "label": "Dispatch"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Sales invoice",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "sale_item",
+   "fieldtype": "Link",
+   "label": "Sold item in kg",
+   "options": "Item"
+  },
+  {
+   "fieldname": "consignee",
+   "fieldtype": "Data",
+   "label": "Consignee or importer"
+  },
+  {
+   "fieldname": "destination_country",
+   "fieldtype": "Link",
+   "label": "Destination",
+   "options": "Country"
+  },
+  {
+   "fieldname": "evidence_section",
+   "fieldtype": "Section Break",
+   "label": "Internal evidence only"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "lot_proof",
+   "fieldtype": "Attach",
+   "label": "Private delivery, run or shipment evidence"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "record_check",
+   "fieldtype": "Select",
+   "label": "Evidence review",
+   "options": "Pending\nChecked\nDisputed"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Review notes"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR Supply Lot",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
