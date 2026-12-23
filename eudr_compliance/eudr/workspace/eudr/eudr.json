@@ -1,0 +1,141 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"eudr_hdr_1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>EUDR Compliance</b></span>\",\"col\":12}},{\"id\":\"eudr_sc_1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"EUDR Farmers\",\"col\":3}},{\"id\":\"eudr_sc_2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"EUDR Source Plots\",\"col\":3}},{\"id\":\"eudr_sc_3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"EUDR Supply Lots\",\"col\":3}},{\"id\":\"eudr_sc_4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"EUDR Dispatch Reviews\",\"col\":3}},{\"id\":\"eudr_sp_1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"eudr_card_1\",\"type\":\"card\",\"data\":{\"card_name\":\"Traceability Registers\",\"col\":6}},{\"id\":\"eudr_card_2\",\"type\":\"card\",\"data\":{\"card_name\":\"Plot & Export Reviews\",\"col\":6}}]",
+ "creation": "2026-12-23 11:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "agriculture",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "EUDR",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Traceability Registers",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Farmer",
+   "link_count": 0,
+   "link_to": "EUDR Farmer",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Source Plot",
+   "link_count": 0,
+   "link_to": "EUDR Source Plot",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Supply Lot",
+   "link_count": 0,
+   "link_to": "EUDR Supply Lot",
+   "link_type": "DocType",
+   "onboard": 1,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Plot & Export Reviews",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Plot Review",
+   "link_count": 0,
+   "link_to": "EUDR Plot Review",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Forest Screen",
+   "link_count": 0,
+   "link_to": "EUDR Forest Screen",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "EUDR Dispatch Review",
+   "link_count": 0,
+   "link_to": "EUDR Dispatch Review",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 10.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "EUDR Farmers",
+   "link_to": "EUDR Farmer",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "EUDR Source Plots",
+   "link_to": "EUDR Source Plot",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "EUDR Supply Lots",
+   "link_to": "EUDR Supply Lot",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "EUDR Dispatch Reviews",
+   "link_to": "EUDR Dispatch Review",
+   "type": "DocType"
+  }
+ ],
+ "title": "EUDR"
+}
