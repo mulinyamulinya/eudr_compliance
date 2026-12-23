@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:farm_block",
+ "creation": "2026-12-16 23:18:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "farm_block",
+  "map_version",
+  "screened_on",
+  "baseline",
+  "change_source",
+  "tree_pixels",
+  "base_pixels",
+  "loss_pixels",
+  "all_pixels",
+  "summary_json",
+  "screen_result"
+ ],
+ "fields": [
+  {
+   "fieldname": "farm_block",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production block",
+   "options": "Location",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "map_version",
+   "fieldtype": "Data",
+   "label": "Location version"
+  },
+  {
+   "fieldname": "screened_on",
+   "fieldtype": "Date",
+   "label": "Screening date"
+  },
+  {
+   "fieldname": "baseline",
+   "fieldtype": "Data",
+   "label": "2020 source"
+  },
+  {
+   "fieldname": "change_source",
+   "fieldtype": "Data",
+   "label": "Loss source"
+  },
+  {
+   "fieldname": "tree_pixels",
+   "fieldtype": "Int",
+   "label": "2020 tree pixels"
+  },
+  {
+   "fieldname": "base_pixels",
+   "fieldtype": "Int",
+   "label": "Baseline sample size"
+  },
+  {
+   "fieldname": "loss_pixels",
+   "fieldtype": "Int",
+   "label": "2021 to 2025 loss pixels"
+  },
+  {
+   "fieldname": "all_pixels",
+   "fieldtype": "Int",
+   "label": "Change sample size"
+  },
+  {
+   "fieldname": "summary_json",
+   "fieldtype": "Long Text",
+   "label": "Screening record"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "screen_result",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Screening status",
+   "options": "Pending\nCheck alerts\nNo detected alert\nIncomplete"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR Forest Screen",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
