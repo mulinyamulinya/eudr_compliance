@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:plot_code",
+ "creation": "2026-12-17 08:11:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "plot_code",
+  "grower",
+  "farm_ref",
+  "crop",
+  "district",
+  "boundary_section",
+  "outline_json",
+  "survey_state",
+  "survey_on",
+  "survey_proof",
+  "rights_section",
+  "rights_proof",
+  "forest_proof",
+  "through_date",
+  "findings",
+  "risk_state",
+  "decision_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "plot_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Plot code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "grower",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Grower",
+   "options": "EUDR Farmer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "farm_ref",
+   "fieldtype": "Data",
+   "label": "Farm reference",
+   "reqd": 1
+  },
+  {
+   "fieldname": "crop",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Crop",
+   "options": "Coffee\nCocoa\nCoffee and cocoa",
+   "reqd": 1
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Data",
+   "label": "District"
+  },
+  {
+   "fieldname": "boundary_section",
+   "fieldtype": "Section Break",
+   "label": "Survey and polygon"
+  },
+  {
+   "description": "One closed WGS84 polygon.",
+   "fieldname": "outline_json",
+   "fieldtype": "Long Text",
+   "label": "GeoJSON boundary"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "survey_state",
+   "fieldtype": "Select",
+   "label": "Boundary status",
+   "options": "Pending\nField estimate\nSurveyed\nDisputed"
+  },
+  {
+   "fieldname": "survey_on",
+   "fieldtype": "Date",
+   "label": "Survey date"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "survey_proof",
+   "fieldtype": "Attach",
+   "label": "Survey record"
+  },
+  {
+   "fieldname": "rights_section",
+   "fieldtype": "Section Break",
+   "label": "Land rights and forest review"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "rights_proof",
+   "fieldtype": "Attach",
+   "label": "Tenure and legal evidence"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "forest_proof",
+   "fieldtype": "Attach",
+   "label": "Dated land-use assessment"
+  },
+  {
+   "fieldname": "through_date",
+   "fieldtype": "Date",
+   "label": "Evidence through"
+  },
+  {
+   "fieldname": "findings",
+   "fieldtype": "Small Text",
+   "label": "Forest status, legality and mitigation"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "risk_state",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Review decision",
+   "options": "Pending\nInvestigate\nNegligible risk\nHold"
+  },
+  {
+   "fieldname": "decision_on",
+   "fieldtype": "Date",
+   "label": "Decision date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR Source Plot",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
