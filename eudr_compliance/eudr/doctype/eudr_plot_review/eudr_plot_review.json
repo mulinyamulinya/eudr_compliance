@@ -1,0 +1,239 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:farm_block",
+ "creation": "2026-12-16 23:18:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "farm_block",
+  "farm_id",
+  "farmer",
+  "commodity",
+  "map_version",
+  "map_copy",
+  "survey_section",
+  "survey_check",
+  "survey_date",
+  "accuracy_m",
+  "survey_source",
+  "survey_file",
+  "legal_section",
+  "tenure",
+  "rights_file",
+  "legal_check",
+  "legal_file",
+  "legal_notes",
+  "forest_section",
+  "forest_check",
+  "evidence_through",
+  "history_file",
+  "forest_notes",
+  "risk_section",
+  "mitigation",
+  "residual_risk",
+  "decision_notes",
+  "review_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "farm_block",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Production block",
+   "options": "Location",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "farm_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Farm reference"
+  },
+  {
+   "fieldname": "farmer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Farmer or grower",
+   "options": "EUDR Farmer"
+  },
+  {
+   "default": "To confirm",
+   "fieldname": "commodity",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Crop in scope",
+   "options": "To confirm\nCoffee\nCocoa\nCoffee and cocoa\nOther"
+  },
+  {
+   "description": "Set from the live Location. A later change requires fresh review.",
+   "fieldname": "map_version",
+   "fieldtype": "Data",
+   "label": "Location version reviewed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "map_copy",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "Plot snapshot",
+   "read_only": 1
+  },
+  {
+   "fieldname": "survey_section",
+   "fieldtype": "Section Break",
+   "label": "Boundary evidence"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "survey_check",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Boundary review",
+   "options": "Pending\nSurvey confirmed\nDisputed"
+  },
+  {
+   "fieldname": "survey_date",
+   "fieldtype": "Date",
+   "label": "Survey date"
+  },
+  {
+   "fieldname": "accuracy_m",
+   "fieldtype": "Float",
+   "label": "Accuracy in metres"
+  },
+  {
+   "fieldname": "survey_source",
+   "fieldtype": "Data",
+   "label": "Surveyor and method"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "survey_file",
+   "fieldtype": "Attach",
+   "label": "Field survey"
+  },
+  {
+   "fieldname": "legal_section",
+   "fieldtype": "Section Break",
+   "label": "Land use and legality"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "tenure",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Land rights",
+   "options": "Pending\nOwnership\nLease\nCustomary rights\nOther\nDisputed"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "rights_file",
+   "fieldtype": "Attach",
+   "label": "Right to use the land"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "legal_check",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Legality review",
+   "options": "Pending\nChecked\nHold"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "legal_file",
+   "fieldtype": "Attach",
+   "label": "Legality evidence"
+  },
+  {
+   "fieldname": "legal_notes",
+   "fieldtype": "Small Text",
+   "label": "Applicable law, community rights and findings"
+  },
+  {
+   "fieldname": "forest_section",
+   "fieldtype": "Section Break",
+   "label": "Forest and land-use history from 31 December 2020"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "forest_check",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Investigation",
+   "options": "Pending\nNo conversion found\nInvestigate\nConversion found"
+  },
+  {
+   "fieldname": "evidence_through",
+   "fieldtype": "Date",
+   "label": "Evidence through"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "history_file",
+   "fieldtype": "Attach",
+   "label": "Forest and field evidence"
+  },
+  {
+   "fieldname": "forest_notes",
+   "fieldtype": "Small Text",
+   "label": "Imagery, observations and reasoning"
+  },
+  {
+   "fieldname": "risk_section",
+   "fieldtype": "Section Break",
+   "label": "Risk assessment"
+  },
+  {
+   "fieldname": "mitigation",
+   "fieldtype": "Small Text",
+   "label": "Corrective actions and outcome"
+  },
+  {
+   "default": "Unassessed",
+   "fieldname": "residual_risk",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Residual risk",
+   "options": "Unassessed\nNegligible\nNon-negligible"
+  },
+  {
+   "fieldname": "decision_notes",
+   "fieldtype": "Small Text",
+   "label": "Reason for decision"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Decision date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR Plot Review",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
