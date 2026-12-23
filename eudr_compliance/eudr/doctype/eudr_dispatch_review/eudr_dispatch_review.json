@@ -1,0 +1,189 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:invoice",
+ "creation": "2026-12-16 23:18:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "invoice",
+  "delivery",
+  "dispatch_reference",
+  "dispatch_date",
+  "dispatch_file",
+  "actual_lots",
+  "dispatch_check",
+  "shipment_section",
+  "shipment_number",
+  "importer",
+  "destination",
+  "hs_code",
+  "product_form",
+  "net_kg",
+  "shipment_file",
+  "chain_check",
+  "chain_notes",
+  "return_section",
+  "dds_reference",
+  "dds_status",
+  "response_date",
+  "response_file"
+ ],
+ "fields": [
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Sales invoice",
+   "options": "Sales Invoice",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "delivery",
+   "fieldtype": "Link",
+   "label": "Delivery note, if applicable",
+   "options": "Delivery Note"
+  },
+  {
+   "fieldname": "dispatch_reference",
+   "fieldtype": "Data",
+   "label": "Dispatch or bag log reference"
+  },
+  {
+   "fieldname": "dispatch_date",
+   "fieldtype": "Date",
+   "label": "Dispatch date"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "dispatch_file",
+   "fieldtype": "Attach",
+   "label": "Dispatch or weighbridge evidence"
+  },
+  {
+   "description": "One batch per line, batch code followed by a comma and kg. Example B-001,25.500. Only enter lots backed by evidence.",
+   "fieldname": "actual_lots",
+   "fieldtype": "Long Text",
+   "label": "Physically dispatched batches"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "dispatch_check",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Dispatch review",
+   "options": "Pending\nConfirmed\nDiscrepancy"
+  },
+  {
+   "fieldname": "shipment_section",
+   "fieldtype": "Section Break",
+   "label": "Shipment and buyer"
+  },
+  {
+   "fieldname": "shipment_number",
+   "fieldtype": "Data",
+   "label": "Shipment reference"
+  },
+  {
+   "fieldname": "importer",
+   "fieldtype": "Data",
+   "label": "Importer legal name"
+  },
+  {
+   "fieldname": "destination",
+   "fieldtype": "Link",
+   "label": "Destination",
+   "options": "Country"
+  },
+  {
+   "fieldname": "hs_code",
+   "fieldtype": "Data",
+   "label": "Confirmed HS code"
+  },
+  {
+   "fieldname": "product_form",
+   "fieldtype": "Data",
+   "label": "Product form"
+  },
+  {
+   "fieldname": "net_kg",
+   "fieldtype": "Float",
+   "label": "Verified net weight in kg"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "shipment_file",
+   "fieldtype": "Attach",
+   "label": "Shipment documents"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "chain_check",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Supply chain review",
+   "options": "Pending\nDirect and checked\nProcessing or blending\nHold"
+  },
+  {
+   "fieldname": "chain_notes",
+   "fieldtype": "Small Text",
+   "label": "Custody, transformations, findings and actions"
+  },
+  {
+   "fieldname": "return_section",
+   "fieldtype": "Section Break",
+   "label": "Importer response"
+  },
+  {
+   "fieldname": "dds_reference",
+   "fieldtype": "Data",
+   "label": "Returned DDS reference"
+  },
+  {
+   "default": "No reference",
+   "fieldname": "dds_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Reported status",
+   "options": "No reference\nReported by importer\nChecked separately\nWithdrawn"
+  },
+  {
+   "fieldname": "response_date",
+   "fieldtype": "Date",
+   "label": "Response date"
+  },
+  {
+   "description": "Upload a private file to this record. Public files and external URLs do not count as evidence.",
+   "fieldname": "response_file",
+   "fieldtype": "Attach",
+   "label": "Correspondence from importer"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-23 11:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "EUDR",
+ "name": "EUDR Dispatch Review",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "print": 0,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
